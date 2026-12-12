@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-12-12",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "dac1.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1/..1010+11010+2+11002+1820..1140+1160.USD+PT_B5G.Q+V/all?format=csvfilewithlabels",
+      "bytes": 3389806,
+      "sha256": "4ba7871286af8c67d73c1ac34afcae79dfecc9fa6aa85d31a9b9a47156fe9de0"
+    },
+    {
+      "name": "dac1-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.DCD.FSD/DSD_DAC1@DF_DAC1/latest?references=all",
+      "bytes": 1478235,
+      "sha256": "21040e44be6ca43ab4e4e69776fbadd7431c9e7fa7feb23a049733b1e19cc062"
+    }
+  ]
+}
