@@ -262,8 +262,8 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 4,
-            "dy": -12,
+            "dx": 10,
+            "dy": 18,
             "textAnchor": "start"
           }
         ]
