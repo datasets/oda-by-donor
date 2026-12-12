@@ -1,7 +1,7 @@
 {
   "name": "oda-by-donor",
   "title": "Foreign Aid (ODA) by Donor Country",
-  "description": "Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD. Aid from the 31 rich donor countries fell by almost a quarter in 2025, to about $165 billion, the steepest fall since the series starts in 1960; US aid more than halved.",
+  "description": "Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD. Aid from the rich donor countries of the OECD's Development Assistance Committee fell by almost a quarter in 2025, to about $166 billion at 2024 prices, the steepest fall since the series starts in 1960; US aid more than halved.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -65,7 +65,7 @@
           {
             "name": "donor_group",
             "type": "string",
-            "description": "DAC member (the 31 member countries of the OECD Development Assistance Committee plus EU Institutions), other provider (countries outside the DAC that report to it) or aggregate (an OECD total: never add these to the countries).",
+            "description": "DAC member (the 32 member countries of the OECD Development Assistance Committee plus EU Institutions, as of 2025), other provider (countries outside the DAC that report to it, including Romania, a DAC associate) or aggregate (an OECD total: never add these to the countries).",
             "constraints": {
               "enum": [
                 "DAC member",
@@ -128,12 +128,12 @@
           {
             "name": "refugee_costs_usd_m_2024_prices",
             "type": "number",
-            "description": "Aid spent on hosting refugees in the donor country (first-year costs the OECD counts as aid), million US dollars at constant 2024 prices, headline basis. Blank where not reported, including 2025 in this release."
+            "description": "Aid spent on hosting refugees in the donor country (first-year costs the OECD counts as aid), net disbursements, million US dollars at constant 2024 prices. Blank where not reported."
           },
           {
             "name": "refugee_costs_pct_of_oda",
             "type": "number",
-            "description": "In-donor refugee costs as a percent of the donor's headline aid in 2024 prices, 1 decimal."
+            "description": "In-donor refugee costs as a percent of the donor's headline aid, both at 2024 prices, 1 decimal."
           }
         ]
       }
@@ -187,7 +187,7 @@
     {
       "name": "dac-aid-over-time",
       "title": "Aid from rich donor countries fell by almost a quarter in 2025, the steepest fall since 1960",
-      "description": "Official development assistance from the 31 DAC member countries, billion US dollars at 2024 prices. Headline basis: net disbursements to 2017, grant equivalent from 2018. Aid fell from $215 billion in 2024 to $165 billion in 2025 (OECD preliminary figures).",
+      "description": "Official development assistance from DAC member countries (the OECD's DAC countries total), billion US dollars at 2024 prices. Headline basis: net disbursements to 2017, grant equivalent from 2018. Aid fell from $215 billion in 2024 to $166 billion in 2025 (OECD preliminary figures).",
       "resourceName": "by-donor-and-year",
       "specType": "plot",
       "spec": {
@@ -240,7 +240,7 @@
               {
                 "year": 2025,
                 "v": 165.5,
-                "label": "2025: $165 billion"
+                "label": "2025: $166 billion"
               }
             ],
             "x": "year",
@@ -271,8 +271,8 @@
     },
     {
       "name": "change-by-donor",
-      "title": "The US cut more aid in 2025 than all other donors combined",
-      "description": "Change in official development assistance from 2024 to 2025, billion US dollars at 2024 prices, DAC members (OECD preliminary figures, grant equivalent). The US fell by $37 billion; the other 31 members together by about $16 billion, net of the eight that gave more.",
+      "title": "The US cut more aid in 2025 than all other DAC members combined",
+      "description": "Change in official development assistance from 2024 to 2025, billion US dollars at 2024 prices, DAC members (OECD preliminary figures, grant equivalent). The US fell by $37 billion; the other 32 members together by about $16 billion, net of the eight that gave more.",
       "resourceName": "change-2024-2025",
       "specType": "plot",
       "spec": {

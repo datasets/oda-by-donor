@@ -1,25 +1,26 @@
-Aid from the 31 rich donor countries of the OECD's Development Assistance Committee (DAC) fell from about $215 billion in 2024 to $165 billion in 2025 (in 2024 dollars), a fall of 23%, the steepest since the series starts in 1960. This dataset gives official development assistance (ODA) for 56 donor countries and groups from 1960 to 2025: in current and constant dollars, as a share of national income, and the part spent on refugees in the donor country.
+Aid from the donor countries of the OECD's Development Assistance Committee (DAC) fell from about $215 billion in 2024 to $166 billion in 2025, at 2024 prices: a fall of 23%, the steepest since the series starts in 1960. This dataset gives official development assistance (ODA) for 56 donor countries and groups from 1960 to 2025: in current and constant dollars, as a share of national income, and the part spent on refugees in the donor country.
 
 ## What stands out
 
-- **The US cut more than all other DAC members combined.** US aid fell from $65 billion to $28 billion, down 57%, after the dismantling of USAID. That is $37 billion; the other 31 members together gave about $16 billion less. The US is still, just, the largest donor ($28 billion, against Germany's $27 billion), but its share of DAC aid fell from 30% to 17%.
-- **It is not only the US.** 24 of the 32 members (the 31 countries plus EU Institutions) gave less in 2025. Germany fell from $33 billion to $27 billion (down 17%), the UK from $18 billion to $16 billion and France from $15 billion to $14 billion (both down 11%); Czechia, Ireland, Belgium and Poland all cut by about a fifth or more. Spain (up 11%), Sweden (10%) and Luxembourg (9%) gave more.
-- **The biggest falls before this were half the size.** On the one basis that runs back to 1960 (net disbursements), the worst years before 2025 were 1973 (down 15%) and 1995 (down 11%). In real terms DAC aid is back below its 2016 level.
+- **The US cut more than all other DAC members combined.** US aid fell from $65 billion to $28 billion, down 57%, after the dismantling of USAID. That is $37 billion at 2024 prices; the other 32 members together gave about $16 billion less. At 2024 prices the US is still, just, the largest donor ($28 billion, against Germany's $27 billion; in current dollars Germany is slightly ahead), but its share of DAC aid fell from 30% to 17%.
+- **It is not only the US.** 25 of the 33 members (32 countries plus EU Institutions) gave less in 2025. Germany fell from $33 billion to $27 billion (down 17%), the UK from $18 billion to $16 billion and France from $15 billion to $14 billion (both down 11%); Czechia, Ireland, Belgium and Poland all cut by about a fifth or more. Spain (up 11%), Sweden (10%) and Luxembourg (9%) gave more.
+- **The previous record fall was 15%, in 1973.** On the one basis that runs back to 1960 (net disbursements), the worst years before 2025 were 1973 (down 15%) and 1995 (down 11%). In real terms DAC aid is back below its 2016 level.
 - **Aid is 0.26% of donors' national income, against a UN target of 0.7%.** That is down from 0.34% in 2024. Only Norway (1.03%), Luxembourg (0.99%), Sweden (0.85%) and Denmark (0.72%) met the target in 2025. US aid was 0.09% of its national income, level with 1997 as its lowest on record.
-- **In 2022, 15% of aid never left the donor country.** When Ukrainians fled in 2022, donors counted $35 billion of the cost of hosting refugees at home as aid; for the UK it was 29% of its aid.
+- **In 2022, 15% of aid never left the donor country.** In 2022, the year millions fled Ukraine, DAC countries counted $35 billion (at 2024 prices) of the cost of hosting refugees at home as aid; for the UK it was 29% of its aid. In 2025 the share was 13%.
 
 ## Data
 
-- `data/oda-by-donor.csv`: one row per donor and year, 1960 to 2025 (2,476 rows). Donors are the 32 DAC members (31 countries plus EU Institutions), 19 other countries that report to the DAC (Türkiye, the United Arab Emirates, Qatar and others) and five OECD totals (`donor_group` says which; never add the totals to the countries). Columns: aid in million US dollars at current prices and at 2024 prices, and in billions at 2024 prices; aid as a percent of gross national income; which basis the headline figure uses; the same on a net-disbursement basis for every year; and in-donor refugee costs.
+- `data/oda-by-donor.csv`: one row per donor and year, 1960 to 2025 (2,476 rows). Donors are the 33 DAC members (32 countries plus EU Institutions), 18 other countries that report to the DAC (Türkiye, the United Arab Emirates, Qatar and others) and five OECD totals (`donor_group` says which; never add the totals to the countries). Columns: aid in million US dollars at current prices and at 2024 prices, and in billions at 2024 prices; aid as a percent of gross national income; which basis the headline figure uses; the same on a net-disbursement basis for every year; and in-donor refugee costs.
 - `data/change-latest-year.csv`: each DAC member's aid in 2024 and 2025 at 2024 prices, and the change in dollars and percent.
 
 The headline columns follow the OECD's own convention: from 2018 the OECD measures aid as "grant equivalent" (a loan counts only for its gift element), before that as net disbursements (money out minus loan repayments). The `oda_net_*` columns give net disbursements for every year, for a series on one basis.
 
 ## Caveats
 
-- **2025 is preliminary.** The OECD's 2025 figures are early estimates from donors, revised when final data come out; refugee costs for 2025 are not yet reported.
+- **2025 is preliminary.** The OECD's 2025 figures are early estimates from donors, revised when final data come out.
+- **"DAC countries (total)" is the OECD's aggregate**: the member countries plus Romania, which became an associate in 2025 (Romania has its own row as an other provider).
 - **The basis changes in 2018.** For DAC countries in 2018 the two measures differ by about 1.5%; for donors that lend a lot it is larger, for Japan by two fifths. Use the `oda_net_*` columns for long comparisons.
-- **"DAC countries (total)" excludes EU Institutions**, which the OECD counts as a member; "DAC members including EU Institutions (total)" adds them, and partly double counts, because EU budgets are funded by member states.
+- **It excludes EU Institutions**, which the OECD counts as a member; "DAC members including EU Institutions (total)" adds them, and partly double counts, because EU budgets are funded by member states.
 - **Constant prices use the OECD's DAC deflators** (2024 = 100), which adjust for each donor's inflation and exchange rate; they are not the same as deflating by US inflation.
 
 ## Source and licence

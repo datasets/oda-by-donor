@@ -14,9 +14,9 @@ Retrieved 2026-12-12 by `scripts/fetch.mjs`. No key or login. Every request send
 
 ## What the build does
 
-`scripts/build.mjs` makes one row per provider and year. Headline columns use grant equivalent (measure 11010 / 11002) from 2018 and net disbursements (1010 at flow 1140 / measure 2) before, the OECD's own headline convention. Net disbursements are also kept for every year. Refugee costs use the same basis as the headline. Two OECD groups are left out: "Multilaterals organisations" (ALLM), which in this dataflow holds only the EU Institutions' figures (already a row), and "Other countries" (W_O), a residual. `data/change-latest-year.csv` compares 2025 with 2024 for the 32 DAC members.
+`scripts/build.mjs` makes one row per provider and year. Headline columns use grant equivalent (measure 11010 / 11002) from 2018 and net disbursements (1010 at flow 1140 / measure 2) before, the OECD's own headline convention. Net disbursements are also kept for every year. Refugee costs are net disbursements in every year (they are grants, so close to grant equivalent, and the OECD reports them on this basis sooner). Two OECD groups are left out: "Multilaterals organisations" (ALLM), which in this dataflow holds only the EU Institutions' figures (already a row), and "Other countries" (W_O), a residual. `data/change-latest-year.csv` compares 2025 with 2024 for the 33 DAC members.
 
-Checks (the build stops if any fails): no duplicate provider-year; percent of GNI between -1 and 3; the DAC total for 2024 between $200 and $230 billion; current and 2024-price values equal in 2024; exactly 32 DAC members; every constant-price value based on 2024.
+Checks (the build stops if any fails): no duplicate provider-year; percent of GNI between -1 and 3; the DAC total for 2024 between $200 and $230 billion; current and 2024-price values equal in 2024; exactly 33 DAC members (32 countries, including Latvia from 2025, plus EU Institutions); every constant-price value based on 2024.
 
 ## Terms
 

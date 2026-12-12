@@ -35,7 +35,7 @@ const AGG = {
   DAC: "DAC countries (total)", DAC_EC: "DAC members including EU Institutions (total)", DACEU: "DAC EU countries (total)",
   G7: "G7 (total)", WXDAC: "Non-DAC providers (total)",
 };
-const DAC_MEMBERS = new Set("AUS AUT BEL CAN CZE DNK EST FIN FRA DEU GRC HUN ISL IRL ITA JPN KOR LTU LUX NLD NZL NOR POL PRT SVK SVN ESP SWE CHE GBR USA 4EU001".split(" "));
+const DAC_MEMBERS = new Set("AUS AUT BEL CAN CZE DNK EST FIN FRA DEU GRC HUN ISL IRL ITA JPN KOR LTU LUX LVA NLD NZL NOR POL PRT SVK SVN ESP SWE CHE GBR USA 4EU001".split(" "));
 const GE_FROM = 2018;
 
 const src = parseCsv(readFileSync(join(ROOT, "archive", "dac1.csv"), "utf8"));
@@ -63,7 +63,7 @@ for (const d of [...names.keys()].sort().filter((d) => !SKIP.has(d))) {
     const head = ge ? g(d, y, "11010", "1160", "USD", "V") : net;
     const head24 = ge ? g(d, y, "11010", "1160", "USD", "Q") : net24;
     const headPct = ge ? g(d, y, "11002", "1160", "PT_B5G", "V") : netPct;
-    const ref24 = ge ? g(d, y, "1820", "1160", "USD", "Q") : g(d, y, "1820", "1140", "USD", "Q");
+    const ref24 = g(d, y, "1820", "1140", "USD", "Q"); // net disbursements every year: grants, so close to grant equivalent, and reported earlier
     if ([net, net24, head, head24].every((x) => x === undefined)) continue;
     out.push({
       donor_code: d, donor: AGG[d] ?? names.get(d), donor_group: group, year: y,
@@ -88,7 +88,7 @@ const dac = (y) => out.find((r) => r.donor_code === "DAC" && r.year === y);
 if (!(dac(2024).oda_usd_m_2024_prices > 200000 && dac(2024).oda_usd_m_2024_prices < 230000)) throw new Error("DAC 2024 total out of range");
 if (Math.abs(dac(2024).oda_usd_m - dac(2024).oda_usd_m_2024_prices) > 1) throw new Error("2024 current and 2024-price values should match");
 const members = [...new Set(out.filter((r) => r.donor_group === "DAC member").map((r) => r.donor_code))];
-if (members.length !== 32) throw new Error(`expected 32 DAC members, got ${members.length}`);
+if (members.length !== 33) throw new Error(`expected 33 DAC members, got ${members.length}`);
 
 const cols = Object.keys(out[0]);
 const esc = (v) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
@@ -101,7 +101,7 @@ const change = out.filter((r) => r.donor_group === "DAC member" && r.year === la
   return { donor_code: r.donor_code, donor: r.donor, [`oda_${prev}_usd_m`]: a, [`oda_${last}_usd_m`]: b,
     change_usd_bn: Math.round((b - a) / 10) / 100, change_pct: Math.round((b / a - 1) * 1000) / 10 };
 }).sort((x, y) => x.change_usd_bn - y.change_usd_bn);
-if (change.length !== 32) throw new Error("change table should have 32 members");
+if (change.length !== 33) throw new Error("change table should have 33 members");
 const ccols = Object.keys(change[0]);
 writeFileSync(join(ROOT, "data", "change-latest-year.csv"), [ccols.join(","), ...change.map((r) => ccols.map((c) => esc(r[c])).join(","))].join("\n") + "\n");
 console.log(`${out.length} rows, ${new Set(out.map((r) => r.donor_code)).size} providers, ${years[0]}-${years.at(-1)}`);
