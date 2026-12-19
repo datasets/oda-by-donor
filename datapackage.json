@@ -1,7 +1,7 @@
 {
   "name": "oda-by-donor",
   "title": "Foreign Aid (ODA) by Donor Country",
-  "description": "Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD. Aid from the rich donor countries of the OECD's Development Assistance Committee fell by almost a quarter in 2025, to about $166 billion at 2024 prices, the steepest fall since the series starts in 1960; US aid more than halved.",
+  "description": "Aid from the rich donor countries of the OECD's Development Assistance Committee fell by almost a quarter in 2025, to about $166 billion at 2024 prices, the steepest fall since the series starts in 1960; US aid more than halved. Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -290,7 +290,7 @@
             "type": "barX",
             "x": "change_usd_bn",
             "y": "donor",
-            "fill": "#b91c1c",
+            "fill": "#111827",
             "sort": "change_usd_bn"
           },
           {
