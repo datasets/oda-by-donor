@@ -224,7 +224,7 @@
               {
                 "year": 2023,
                 "v": 229.2,
-                "label": "2023: $229 billion"
+                "label": "2023: $229bn"
               }
             ],
             "x": "year",
@@ -239,8 +239,8 @@
             "staticData": [
               {
                 "year": 2025,
-                "v": 140,
-                "label": "2025:\n$171 billion"
+                "v": 152,
+                "label": "2025:\n$171bn"
               }
             ],
             "x": "year",
@@ -256,7 +256,7 @@
               {
                 "year": 1960,
                 "v": 42.3,
-                "label": "1960: $42 billion"
+                "label": "1960: $42bn"
               }
             ],
             "x": "year",
