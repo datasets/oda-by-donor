@@ -239,16 +239,16 @@
             "staticData": [
               {
                 "year": 2025,
-                "v": 171.1,
+                "v": 140,
                 "label": "2025:\n$171 billion"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 6,
+            "dx": 0,
             "dy": 0,
-            "textAnchor": "start"
+            "textAnchor": "end"
           },
           {
             "type": "text",
@@ -266,8 +266,7 @@
             "dy": 18,
             "textAnchor": "start"
           }
-        ],
-        "marginRight": 92
+        ]
       }
     },
     {
