@@ -1,12 +1,12 @@
 # Provenance
 
-Retrieved 2026-12-12 by `scripts/fetch.mjs`. No key or login. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`.
+Retrieved 2026-12-23 by `scripts/fetch.mjs`. No key or login. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`.
 
 ## What was fetched
 
 | File here | Source | Notes |
 |---|---|---|
-| `dac1.csv` | https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1/..1010+11010+2+11002+1820..1140+1160.USD+PT_B5G.Q+V/all?format=csvfilewithlabels | OECD DAC1 (flows by provider), version 1.8, SDMX-CSV with labels. Measures: 1010 ODA total (net disbursements 1140 and grant equivalent 1160), 11010 ODA grant equivalent, 2 ODA % GNI (net), 11002 ODA % GNI (grant equivalent), 1820 in-donor refugee costs; US dollars at current prices (V) and constant 2024 prices (Q), and percent of GNI. 11,695 observations. |
+| `dac1.csv` | https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1/..1010+11010+2+11002+1820..1140+1160.USD+PT_B5G.Q+V/all?format=csvfilewithlabels | OECD DAC1 (flows by provider), version 1.8, SDMX-CSV with labels. Measures: 1010 ODA total (net disbursements 1140 and grant equivalent 1160), 11010 ODA grant equivalent, 2 ODA % GNI (net), 11002 ODA % GNI (grant equivalent), 1820 in-donor refugee costs; US dollars at current prices (V) and constant 2024 prices (Q), and percent of GNI. 11,814 observations. |
 | `dac1-structure.xml` | https://sdmx.oecd.org/public/rest/dataflow/OECD.DCD.FSD/DSD_DAC1@DF_DAC1/latest?references=all | Data structure and code lists (measure, provider, flow type, price base names). |
 | `oecd-terms-and-conditions.txt` | https://www.oecd.org/en/about/terms-conditions.html | Read from the Internet Archive snapshot of 2026-12-03 21:18:59 UTC, because oecd.org answers scripted requests with HTTP 403 (Cloudflare). Same file as archived for hours-worked-by-country and plastic-waste-by-country. Plain text; no keys or tokens. |
 

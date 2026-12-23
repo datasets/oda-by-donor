@@ -1,7 +1,7 @@
 {
   "name": "oda-by-donor",
   "title": "Foreign Aid (ODA) by Donor Country",
-  "description": "Aid from the rich donor countries of the OECD's Development Assistance Committee fell by almost a quarter in 2025, to about $166 billion at 2024 prices, the steepest fall since the series starts in 1960; US aid more than halved. Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD.",
+  "description": "Aid from the rich donor countries of the OECD's Development Assistance Committee fell by a fifth in 2025, to about $171 billion at 2024 prices, the steepest fall since the series starts in 1960; US aid halved. Official development assistance from 56 donor countries and groups, 1960 to 2025, from the OECD.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -37,7 +37,7 @@
   ],
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2026-12-12"
+    "snapshot": "2026-12-23"
   },
   "resources": [
     {
@@ -186,8 +186,8 @@
   "views": [
     {
       "name": "dac-aid-over-time",
-      "title": "Aid from rich donor countries fell by almost a quarter in 2025, the steepest fall since 1960",
-      "description": "Official development assistance from DAC member countries (the OECD's DAC countries total), billion US dollars at 2024 prices. Headline basis: net disbursements to 2017, grant equivalent from 2018. Aid fell from $215 billion in 2024 to $166 billion in 2025 (OECD preliminary figures).",
+      "title": "Aid from rich donor countries fell by a fifth in 2025, the steepest on record",
+      "description": "Official development assistance from DAC member countries (the OECD's DAC countries total), billion US dollars at 2024 prices. Headline basis: net disbursements to 2017, grant equivalent from 2018. Aid fell from $215 billion in 2024 to $171 billion in 2025 (OECD figures as revised in December 2026).",
       "resourceName": "by-donor-and-year",
       "specType": "plot",
       "spec": {
@@ -239,8 +239,8 @@
             "staticData": [
               {
                 "year": 2025,
-                "v": 165.5,
-                "label": "2025: $166 billion"
+                "v": 171.1,
+                "label": "2025: $171 billion"
               }
             ],
             "x": "year",
@@ -272,7 +272,7 @@
     {
       "name": "change-by-donor",
       "title": "The US cut more aid in 2025 than all other DAC members combined",
-      "description": "Change in official development assistance from 2024 to 2025, billion US dollars at 2024 prices, DAC members (OECD preliminary figures, grant equivalent). The US fell by $37 billion; the other 32 members together by about $16 billion, net of the eight that gave more.",
+      "description": "Change in official development assistance from 2024 to 2025, billion US dollars at 2024 prices, DAC members (OECD figures as revised in December 2026, grant equivalent). The US fell by $33 billion; the other 32 members together by about $14 billion, net of the ten that gave more.",
       "resourceName": "change-2024-2025",
       "specType": "plot",
       "spec": {

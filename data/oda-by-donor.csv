@@ -54,7 +54,7 @@ donor_code,donor,donor_group,year,oda_usd_m,oda_usd_m_2024_prices,oda_usd_bn_202
 4EU001,EU Institutions,DAC member,2022,22534.05,25305.72,25.31,,grant equivalent,27165.87,30507.25,,,
 4EU001,EU Institutions,DAC member,2023,26873.3,27668.13,27.67,,grant equivalent,37544.23,38654.68,,,
 4EU001,EU Institutions,DAC member,2024,27759.04,27759.04,27.76,,grant equivalent,35654.14,35654.14,,,
-4EU001,EU Institutions,DAC member,2025,26054.17,24413.22,24.41,,grant equivalent,52904.77,49572.7,,,
+4EU001,EU Institutions,DAC member,2025,26205.14,24554.68,24.55,,grant equivalent,53111.44,49766.35,,,
 ARE,United Arab Emirates,other provider,1970,0.51,3.58,0,,net disbursements,0.51,3.58,,,
 ARE,United Arab Emirates,other provider,1971,99.52,655.3,0.66,,net disbursements,99.52,655.3,,,
 ARE,United Arab Emirates,other provider,1972,112.76,673.04,0.67,,net disbursements,112.76,673.04,,,
@@ -110,7 +110,7 @@ ARE,United Arab Emirates,other provider,2021,1482.83,1548.22,1.55,0.4,grant equi
 ARE,United Arab Emirates,other provider,2022,1410.91,1516.67,1.52,0.28,grant equivalent,1560.29,1677.24,,,
 ARE,United Arab Emirates,other provider,2023,2068.28,2117.65,2.12,0.4,grant equivalent,1959.15,2005.92,,,
 ARE,United Arab Emirates,other provider,2024,2084.33,2084.33,2.08,0.37,grant equivalent,2147.16,2147.16,,,
-ARE,United Arab Emirates,other provider,2025,3408.85,3240.55,3.24,0.61,grant equivalent,3028.43,2878.91,,,
+ARE,United Arab Emirates,other provider,2025,2635.9,2505.75,2.51,0.41,grant equivalent,2700.1,2566.79,,,
 AUS,Australia,DAC member,1960,58.9,681.08,0.68,0.37,net disbursements,58.9,681.08,0.37,,
 AUS,Australia,DAC member,1961,70.7,811.59,0.81,0.44,net disbursements,70.7,811.59,0.44,,
 AUS,Australia,DAC member,1962,73.8,838.35,0.84,0.43,net disbursements,73.8,838.35,0.43,,
@@ -176,7 +176,7 @@ AUS,Australia,DAC member,2021,3546.44,3584.94,3.58,0.22,grant equivalent,3546.44
 AUS,Australia,DAC member,2022,3045.98,3078.85,3.08,0.19,grant equivalent,3078.79,3112.02,,,
 AUS,Australia,DAC member,2023,3253.29,3316.89,3.32,0.19,grant equivalent,3250.51,3314.05,,,
 AUS,Australia,DAC member,2024,3384.14,3384.14,3.38,0.19,grant equivalent,3654.84,3654.84,,,
-AUS,Australia,DAC member,2025,3291.2,3291.12,3.29,0.18,grant equivalent,3244.57,3244.49,,,
+AUS,Australia,DAC member,2025,3393.15,3393.07,3.39,0.19,grant equivalent,3363.38,3363.3,,,
 AUT,Austria,DAC member,1960,0.1,1.64,0,0,net disbursements,0.1,1.64,0,,
 AUT,Austria,DAC member,1961,2.9,45.33,0.05,0.04,net disbursements,2.9,45.33,0.04,,
 AUT,Austria,DAC member,1962,2.3,34.49,0.03,0.03,net disbursements,2.3,34.49,0.03,,
@@ -242,7 +242,7 @@ AUT,Austria,DAC member,2021,1466.78,1571.26,1.57,0.31,grant equivalent,1492.15,1
 AUT,Austria,DAC member,2022,1847.06,2118.49,2.12,0.39,grant equivalent,1836.06,2105.87,,426.75,20.1
 AUT,Austria,DAC member,2023,1958.53,2038.74,2.04,0.38,grant equivalent,1830.62,1905.59,,299.08,14.7
 AUT,Austria,DAC member,2024,1824.45,1824.45,1.82,0.35,grant equivalent,1727.91,1727.91,,103.85,5.7
-AUT,Austria,DAC member,2025,1839.88,1716.12,1.72,0.33,grant equivalent,1750.42,1632.67,,104.77,6.1
+AUT,Austria,DAC member,2025,1839.88,1716.12,1.72,0.32,grant equivalent,1750.42,1632.67,,104.77,6.1
 AZE,Azerbaijan,other provider,2014,15.88,17,0.02,0.02,net disbursements,15.88,17,0.02,,
 AZE,Azerbaijan,other provider,2015,12.96,15.36,0.02,0.02,net disbursements,12.96,15.36,0.02,,
 AZE,Azerbaijan,other provider,2016,13.43,16.09,0.02,0.04,net disbursements,13.43,16.09,0.04,,
@@ -253,7 +253,7 @@ AZE,Azerbaijan,other provider,2020,44.38,49.27,0.05,0.1,grant equivalent,44.38,4
 AZE,Azerbaijan,other provider,2022,43.99,47.29,0.05,0.06,grant equivalent,43.99,47.29,,,
 AZE,Azerbaijan,other provider,2023,102.45,104.9,0.1,0.15,grant equivalent,102.45,104.9,,,
 AZE,Azerbaijan,other provider,2024,60.74,60.74,0.06,0.08,grant equivalent,60.74,60.74,,,
-AZE,Azerbaijan,other provider,2025,47.47,45.13,0.05,0.06,grant equivalent,47.47,45.13,,,
+AZE,Azerbaijan,other provider,2025,39.47,37.53,0.04,0.05,grant equivalent,39.47,37.53,,,
 BEL,Belgium,DAC member,1960,100.9,1151.47,1.15,0.88,net disbursements,100.9,1151.47,0.88,,
 BEL,Belgium,DAC member,1961,92.1,1039.02,1.04,0.76,net disbursements,92.1,1039.02,0.76,,
 BEL,Belgium,DAC member,1962,69.8,773.19,0.77,0.54,net disbursements,69.8,773.19,0.54,,
@@ -319,7 +319,7 @@ BEL,Belgium,DAC member,2021,2615.51,2743.48,2.74,0.43,grant equivalent,2649.18,2
 BEL,Belgium,DAC member,2022,2656.53,2936.77,2.94,0.45,grant equivalent,2687.45,2970.95,,353.58,12
 BEL,Belgium,DAC member,2023,2814.45,2867.98,2.87,0.44,grant equivalent,2865.67,2920.18,,365.26,12.7
 BEL,Belgium,DAC member,2024,3239.33,3239.33,3.24,0.48,grant equivalent,3246.53,3246.53,,472.79,14.6
-BEL,Belgium,DAC member,2025,2717.71,2544.91,2.54,0.37,grant equivalent,2738.94,2564.79,,254.86,10
+BEL,Belgium,DAC member,2025,2729.63,2556.07,2.56,0.37,grant equivalent,2750.91,2576,,254.86,10
 BGR,Bulgaria,other provider,2010,40.49,65.94,0.07,0.09,net disbursements,40.49,65.94,0.09,,
 BGR,Bulgaria,other provider,2011,48.38,70.73,0.07,0.09,net disbursements,48.38,70.73,0.09,,
 BGR,Bulgaria,other provider,2012,39.95,62.55,0.06,0.08,net disbursements,39.95,62.55,0.08,,
@@ -335,7 +335,7 @@ BGR,Bulgaria,other provider,2021,91.2,111.94,0.11,0.12,grant equivalent,91.2,111
 BGR,Bulgaria,other provider,2022,232.45,276.84,0.28,0.27,grant equivalent,232.45,276.84,,135.39,48.9
 BGR,Bulgaria,other provider,2023,169.76,182.05,0.18,0.17,grant equivalent,169.76,182.05,,25.73,14.1
 BGR,Bulgaria,other provider,2024,144.23,144.23,0.14,0.13,grant equivalent,144.23,144.23,,3.02,2.1
-BGR,Bulgaria,other provider,2025,136.75,125.12,0.13,0.12,grant equivalent,136.75,125.12,,1.49,1.2
+BGR,Bulgaria,other provider,2025,137.17,125.5,0.13,0.11,grant equivalent,137.17,125.5,,1.49,1.2
 CAN,Canada,DAC member,1960,64.87,525.8,0.53,0.16,net disbursements,64.87,525.8,0.16,,
 CAN,Canada,DAC member,1961,60.6,509.39,0.51,0.15,net disbursements,60.6,509.39,0.15,,
 CAN,Canada,DAC member,1962,41.67,364.78,0.36,0.1,net disbursements,41.67,364.78,0.1,,
@@ -401,7 +401,7 @@ CAN,Canada,DAC member,2021,6302.74,6503.9,6.5,0.32,grant equivalent,6257.69,6457
 CAN,Canada,DAC member,2022,7835.68,7780.38,7.78,0.37,grant equivalent,9274.14,9208.69,,916.86,11.8
 CAN,Canada,DAC member,2023,7965.35,8089.55,8.09,0.38,grant equivalent,9057.99,9199.22,,1716.43,21.2
 CAN,Canada,DAC member,2024,7387.34,7387.34,7.39,0.33,grant equivalent,8422.88,8422.88,,1747.9,23.7
-CAN,Canada,DAC member,2025,7244.35,7220,7.22,0.32,grant equivalent,10131.27,10097.22,,1708.14,23.7
+CAN,Canada,DAC member,2025,7237.77,7213.44,7.21,0.32,grant equivalent,9797.27,9764.34,,1708.14,23.7
 CHE,Switzerland,DAC member,1960,3.5,82.36,0.08,0.04,net disbursements,3.5,82.36,0.04,,
 CHE,Switzerland,DAC member,1961,7.9,178.66,0.18,0.08,net disbursements,7.9,178.66,0.08,,
 CHE,Switzerland,DAC member,1962,4.9,104.83,0.1,0.05,net disbursements,4.9,104.83,0.05,,
@@ -467,7 +467,7 @@ CHE,Switzerland,DAC member,2021,3912.02,4264.59,4.26,0.5,grant equivalent,3911.3
 CHE,Switzerland,DAC member,2022,4497.19,4969.1,4.97,0.56,grant equivalent,4496.38,4968.21,,1397,28.1
 CHE,Switzerland,DAC member,2023,5219.15,5377.33,5.38,0.6,grant equivalent,5191.55,5348.9,,1503.79,28
 CHE,Switzerland,DAC member,2024,4612.53,4612.53,4.61,0.49,grant equivalent,4557.25,4557.25,,1150.44,24.9
-CHE,Switzerland,DAC member,2025,4572.53,4285.3,4.29,0.46,grant equivalent,4513.49,4229.97,,965.45,22.5
+CHE,Switzerland,DAC member,2025,4574.65,4287.28,4.29,0.44,grant equivalent,4515.61,4231.95,,965.8,22.5
 CYP,Cyprus,other provider,2005,15.1,19.12,0.02,0.09,net disbursements,15.1,19.12,0.09,,
 CYP,Cyprus,other provider,2006,26.02,31.94,0.03,0.15,net disbursements,26.02,31.94,0.15,,
 CYP,Cyprus,other provider,2007,34.88,39.89,0.04,0.17,net disbursements,34.88,39.89,0.17,,
@@ -486,6 +486,7 @@ CYP,Cyprus,other provider,2021,20.45,21.35,0.02,0.07,grant equivalent,20.45,21.3
 CYP,Cyprus,other provider,2022,13.71,14.73,0.01,0.05,grant equivalent,13.71,14.73,,,
 CYP,Cyprus,other provider,2023,11.74,12.02,0.01,0.04,grant equivalent,11.74,12.02,,,
 CYP,Cyprus,other provider,2024,12.89,12.89,0.01,0.04,grant equivalent,12.89,12.89,,,
+CYP,Cyprus,other provider,2025,21.52,20.46,0.02,0.06,grant equivalent,21.52,20.46,,,
 CZE,Czechia,DAC member,1993,20,81.72,0.08,,net disbursements,20,81.72,,,
 CZE,Czechia,DAC member,1994,25.25,91.75,0.09,,net disbursements,25.25,91.75,,,
 CZE,Czechia,DAC member,1998,16.16,45.68,0.05,0.03,net disbursements,16.16,45.68,0.03,,
@@ -515,7 +516,7 @@ CZE,Czechia,DAC member,2021,366.11,419.18,0.42,0.13,grant equivalent,366.11,419.
 CZE,Czechia,DAC member,2022,1051.26,1192.8,1.19,0.38,grant equivalent,1051.26,1192.8,,732.96,61.4
 CZE,Czechia,DAC member,2023,810.28,804.72,0.8,0.24,grant equivalent,809.02,803.46,,415.44,51.6
 CZE,Czechia,DAC member,2024,552.75,552.75,0.55,0.16,grant equivalent,551.56,551.56,,161.2,29.2
-CZE,Czechia,DAC member,2025,435.46,398.03,0.4,0.12,grant equivalent,434.24,396.91,,1.97,0.5
+CZE,Czechia,DAC member,2025,434.77,397.4,0.4,0.12,grant equivalent,434.75,397.38,,19.64,4.9
 DAC,DAC countries (total),aggregate,1960,4675.67,42300.45,42.3,0.51,net disbursements,4675.67,42300.45,0.51,,
 DAC,DAC countries (total),aggregate,1961,5243.7,46322.59,46.32,0.54,net disbursements,5243.7,46322.59,0.54,,
 DAC,DAC countries (total),aggregate,1962,5554.37,47428.58,47.43,0.53,net disbursements,5554.37,47428.58,0.53,,
@@ -580,8 +581,8 @@ DAC,DAC countries (total),aggregate,2020,162669.99,179745.85,179.75,0.32,grant e
 DAC,DAC countries (total),aggregate,2021,186550.51,194378.05,194.38,0.33,grant equivalent,185415.34,193591.6,,13951.44,7.2
 DAC,DAC countries (total),aggregate,2022,211214.63,226994.56,226.99,0.37,grant equivalent,213909.57,229942.91,,34500.89,15.2
 DAC,DAC countries (total),aggregate,2023,223921.17,229211.89,229.21,0.37,grant equivalent,226734.74,232147.4,,33892.22,14.8
-DAC,DAC countries (total),aggregate,2024,215141.78,215141.78,215.14,0.34,grant equivalent,212462.16,212462.16,,27976.42,13
-DAC,DAC countries (total),aggregate,2025,174301.55,165512.68,165.51,0.26,grant equivalent,171570.85,163078.04,,21806.02,13.2
+DAC,DAC countries (total),aggregate,2024,215141.73,215141.73,215.14,0.34,grant equivalent,212462.11,212462.11,,27976.42,13
+DAC,DAC countries (total),aggregate,2025,180129.08,171131.56,171.13,0.27,grant equivalent,176482.95,167819.09,,20761.06,12.1
 DACEU,DAC EU countries (total),aggregate,1960,1271.5,12524.89,12.52,0.59,net disbursements,1271.5,12524.89,0.59,,
 DACEU,DAC EU countries (total),aggregate,1961,1498,13940.73,13.94,0.61,net disbursements,1498,13940.73,0.61,,
 DACEU,DAC EU countries (total),aggregate,1962,1595.7,14103.94,14.1,0.59,net disbursements,1595.7,14103.94,0.59,,
@@ -646,8 +647,8 @@ DACEU,DAC EU countries (total),aggregate,2020,73748.6,82095.16,82.1,0.49,grant e
 DACEU,DAC EU countries (total),aggregate,2021,83335.05,87226.78,87.23,0.49,grant equivalent,83699.99,87535.68,,6039.69,6.9
 DACEU,DAC EU countries (total),aggregate,2022,93471.52,104992.37,104.99,0.57,grant equivalent,95546.09,107289.98,,18226.89,17.4
 DACEU,DAC EU countries (total),aggregate,2023,94655.26,97706.38,97.71,0.52,grant equivalent,98031.13,101174.93,,17411.91,17.8
-DACEU,DAC EU countries (total),aggregate,2024,89694.62,89694.62,89.69,0.47,grant equivalent,88943.13,88943.13,,14074.1,15.7
-DACEU,DAC EU countries (total),aggregate,2025,86493.88,80911.54,80.91,0.42,grant equivalent,84880.38,79402.91,,10475.81,12.9
+DACEU,DAC EU countries (total),aggregate,2024,89694.57,89694.57,89.69,0.47,grant equivalent,88943.08,88943.08,,14074.1,15.7
+DACEU,DAC EU countries (total),aggregate,2025,87785.12,82114.91,82.11,0.42,grant equivalent,85626.14,80095.09,,10703.76,13
 DAC_EC,DAC members including EU Institutions (total),aggregate,1960,4675.67,42300.45,42.3,0.51,net disbursements,4675.67,42300.45,0.51,,
 DAC_EC,DAC members including EU Institutions (total),aggregate,1961,5243.7,46322.59,46.32,0.54,net disbursements,5243.7,46322.59,0.54,,
 DAC_EC,DAC members including EU Institutions (total),aggregate,1962,5554.37,47428.58,47.43,0.53,net disbursements,5554.37,47428.58,0.53,,
@@ -712,8 +713,8 @@ DAC_EC,DAC members including EU Institutions (total),aggregate,2020,182237.79,20
 DAC_EC,DAC members including EU Institutions (total),aggregate,2021,205604.87,214395.29,214.4,0.37,grant equivalent,206054.42,215273.64,,13951.44,6.5
 DAC_EC,DAC members including EU Institutions (total),aggregate,2022,233748.68,252300.28,252.3,0.41,grant equivalent,241075.44,260450.16,,34500.89,13.7
 DAC_EC,DAC members including EU Institutions (total),aggregate,2023,250794.47,256880.02,256.88,0.42,grant equivalent,264278.97,270802.08,,33892.22,13.2
-DAC_EC,DAC members including EU Institutions (total),aggregate,2024,242900.82,242900.82,242.9,0.38,grant equivalent,248116.3,248116.3,,27976.42,11.5
-DAC_EC,DAC members including EU Institutions (total),aggregate,2025,200355.72,189925.9,189.93,0.29,grant equivalent,224475.62,212650.74,,21806.02,11.5
+DAC_EC,DAC members including EU Institutions (total),aggregate,2024,242900.77,242900.77,242.9,0.38,grant equivalent,248116.25,248116.25,,27976.42,11.5
+DAC_EC,DAC members including EU Institutions (total),aggregate,2025,206334.22,195686.24,195.69,0.3,grant equivalent,229594.39,217585.45,,20761.06,10.6
 DEU,Germany,DAC member,1960,223.5,1705.11,1.71,0.31,net disbursements,223.5,1705.11,0.31,,
 DEU,Germany,DAC member,1961,366.1,2570.76,2.57,0.45,net disbursements,366.1,2570.76,0.45,,
 DEU,Germany,DAC member,1962,405.1,2723.59,2.72,0.45,net disbursements,405.1,2723.59,0.45,,
@@ -779,7 +780,7 @@ DEU,Germany,DAC member,2021,33272.39,35625.48,35.63,0.76,grant equivalent,32455.
 DEU,Germany,DAC member,2022,35640.63,40324.04,40.32,0.85,grant equivalent,36444.57,41233.62,,5440.79,13.5
 DEU,Germany,DAC member,2023,37904.78,39091.24,39.09,0.82,grant equivalent,41253.29,42544.56,,7514.29,19.2
 DEU,Germany,DAC member,2024,32836.11,32836.11,32.84,0.68,grant equivalent,33249.34,33249.34,,6253.93,19
-DEU,Germany,DAC member,2025,29088.64,27136.9,27.14,0.56,grant equivalent,28031.96,26151.12,,4528.66,16.7
+DEU,Germany,DAC member,2025,30104.32,28084.43,28.08,0.58,grant equivalent,28680.1,26755.77,,4602.41,16.4
 DNK,Denmark,DAC member,1960,5.3,94.49,0.09,0.09,net disbursements,5.3,94.49,0.09,,
 DNK,Denmark,DAC member,1961,8.1,138.72,0.14,0.12,net disbursements,8.1,138.72,0.12,,
 DNK,Denmark,DAC member,1962,7.5,83.29,0.08,0.1,net disbursements,7.5,83.29,0.1,,
@@ -844,8 +845,8 @@ DNK,Denmark,DAC member,2020,2651.54,2841.85,2.84,0.72,grant equivalent,2640.86,2
 DNK,Denmark,DAC member,2021,2921,2920.24,2.92,0.71,grant equivalent,2913.74,2912.98,,63.18,2.2
 DNK,Denmark,DAC member,2022,2770.91,2823.48,2.82,0.67,grant equivalent,2764.33,2816.77,,363.49,12.9
 DNK,Denmark,DAC member,2023,3056.51,3098.25,3.1,0.73,grant equivalent,2988.04,3028.85,,280.32,9
-DNK,Denmark,DAC member,2024,3161.02,3161.02,3.16,0.72,grant equivalent,3017.33,3017.33,,179.69,5.7
-DNK,Denmark,DAC member,2025,3431.14,3254.39,3.25,0.72,grant equivalent,3334.08,3162.33,,168.12,5.2
+DNK,Denmark,DAC member,2024,3160.97,3160.97,3.16,0.72,grant equivalent,3017.28,3017.28,,179.69,5.7
+DNK,Denmark,DAC member,2025,3465.07,3286.57,3.29,0.72,grant equivalent,3368.02,3194.52,,197.43,6
 ESP,Spain,DAC member,1980,162,469.36,0.47,0.08,net disbursements,162,469.36,0.08,,
 ESP,Spain,DAC member,1981,238,789.52,0.79,0.13,net disbursements,238,789.52,0.13,,
 ESP,Spain,DAC member,1982,236,820.26,0.82,0.13,net disbursements,236,820.26,0.13,,
@@ -891,7 +892,7 @@ ESP,Spain,DAC member,2021,3641.9,3812,3.81,0.26,grant equivalent,3358.48,3515.34
 ESP,Spain,DAC member,2022,4275.53,4806.89,4.81,0.3,grant equivalent,4046.53,4549.43,,1019.78,21.2
 ESP,Spain,DAC member,2023,3879.84,3992.92,3.99,0.24,grant equivalent,3650.44,3756.84,,328.27,8.2
 ESP,Spain,DAC member,2024,4345.54,4345.54,4.35,0.25,grant equivalent,4124.4,4124.4,,446.99,10.3
-ESP,Spain,DAC member,2025,5135.91,4809.39,4.81,0.27,grant equivalent,4967.53,4651.72,,682.89,14.2
+ESP,Spain,DAC member,2025,5149.1,4821.75,4.82,0.27,grant equivalent,4970.8,4654.78,,673.56,14
 EST,Estonia,DAC member,1998,0.15,0.53,0,,net disbursements,0.15,0.53,,,
 EST,Estonia,DAC member,1999,0.37,1.28,0,,net disbursements,0.37,1.28,,,
 EST,Estonia,DAC member,2000,0.52,2,0,,net disbursements,0.52,2,,,
@@ -919,7 +920,7 @@ EST,Estonia,DAC member,2021,60.23,72.81,0.07,0.16,grant equivalent,60.23,72.81,,
 EST,Estonia,DAC member,2022,200.93,233.75,0.23,0.54,grant equivalent,200.93,233.75,,159.27,68.1
 EST,Estonia,DAC member,2023,109.5,113.85,0.11,0.28,grant equivalent,109.5,113.85,,35.12,30.8
 EST,Estonia,DAC member,2024,83.73,83.73,0.08,0.2,grant equivalent,83.73,83.73,,2.54,3
-EST,Estonia,DAC member,2025,89.52,82.02,0.08,0.19,grant equivalent,89.52,82.02,,2.26,2.8
+EST,Estonia,DAC member,2025,89.56,82.05,0.08,0.19,grant equivalent,89.56,82.05,,2.26,2.8
 FIN,Finland,DAC member,1961,1.9,20.28,0.02,0.03,net disbursements,1.9,20.28,0.03,,
 FIN,Finland,DAC member,1962,2.2,22.59,0.02,0.04,net disbursements,2.2,22.59,0.04,,
 FIN,Finland,DAC member,1963,2.8,27.51,0.03,0.04,net disbursements,2.8,27.51,0.04,,
@@ -984,7 +985,7 @@ FIN,Finland,DAC member,2021,1441.22,1458.81,1.46,0.47,grant equivalent,1497.6,15
 FIN,Finland,DAC member,2022,1615.62,1732.06,1.73,0.57,grant equivalent,1615.08,1731.49,,439.44,25.4
 FIN,Finland,DAC member,2023,1586.15,1597.93,1.6,0.54,grant equivalent,1643.15,1655.35,,251.35,15.7
 FIN,Finland,DAC member,2024,1408,1408,1.41,0.47,grant equivalent,1366.53,1366.53,,274.31,19.5
-FIN,Finland,DAC member,2025,1411.26,1331.53,1.33,0.44,grant equivalent,1335.08,1259.65,,217.87,16.4
+FIN,Finland,DAC member,2025,1393.12,1314.41,1.31,0.44,grant equivalent,1314.62,1240.35,,217.87,16.6
 FRA,France,DAC member,1960,823.1,7877.58,7.88,1.35,net disbursements,823.1,7877.58,1.35,,
 FRA,France,DAC member,1961,903,8381.43,8.38,1.36,net disbursements,903,8381.43,1.36,,
 FRA,France,DAC member,1962,945.2,8330.91,8.33,1.27,net disbursements,945.2,8330.91,1.27,,
@@ -1050,7 +1051,7 @@ FRA,France,DAC member,2021,15505.62,15658.29,15.66,0.51,grant equivalent,16721.9
 FRA,France,DAC member,2022,16016.25,17654.73,17.65,0.56,grant equivalent,17560.93,19357.43,,1688.67,9.6
 FRA,France,DAC member,2023,15081.36,15399.94,15.4,0.49,grant equivalent,15861.98,16197.05,,1308.89,8.5
 FRA,France,DAC member,2024,15448.26,15448.26,15.45,0.48,grant equivalent,15073.83,15073.83,,1227.19,7.9
-FRA,France,DAC member,2025,14532.9,13770.34,13.77,0.42,grant equivalent,13905.74,13176.08,,1070.39,7.8
+FRA,France,DAC member,2025,14469.24,13710.02,13.71,0.42,grant equivalent,13678.82,12961.07,,1006.47,7.3
 G7,G7 (total),aggregate,1960,4459.77,39564.6,39.56,0.53,net disbursements,4459.77,39564.6,0.53,,
 G7,G7 (total),aggregate,1961,4980,42932.52,42.93,0.56,net disbursements,4980,42932.52,0.56,,
 G7,G7 (total),aggregate,1962,5295.57,44258.36,44.26,0.55,net disbursements,5295.57,44258.36,0.55,,
@@ -1116,7 +1117,7 @@ G7,G7 (total),aggregate,2021,142317.63,149201.12,149.2,0.33,grant equivalent,141
 G7,G7 (total),aggregate,2022,159908.92,171758.32,171.76,0.36,grant equivalent,162809.26,174958.69,,23212.2,13.5
 G7,G7 (total),aggregate,2023,170317.88,174057.1,174.06,0.36,grant equivalent,173928.85,177812.8,,25048.39,14.4
 G7,G7 (total),aggregate,2024,162473.32,162473.32,162.47,0.33,grant equivalent,160476.47,160476.47,,21663.16,13.3
-G7,G7 (total),aggregate,2025,120495.88,114773.79,114.77,0.23,grant equivalent,119104.35,113586.03,,17091.63,14.9
+G7,G7 (total),aggregate,2025,126037.04,120122.21,120.12,0.24,grant equivalent,123744.3,118069.5,,15853.06,13.2
 GBR,United Kingdom,DAC member,1960,406.8,4999.02,5,0.56,net disbursements,406.8,4999.02,0.56,,
 GBR,United Kingdom,DAC member,1961,456.8,5419.51,5.42,0.59,net disbursements,456.8,5419.51,0.59,,
 GBR,United Kingdom,DAC member,1962,421,4811.47,4.81,0.52,net disbursements,421,4811.47,0.52,,
@@ -1182,7 +1183,7 @@ GBR,United Kingdom,DAC member,2021,15712.01,16995.27,17,0.5,grant equivalent,162
 GBR,United Kingdom,DAC member,2022,15761.81,18001.5,18,0.51,grant equivalent,15761.32,18000.94,,5195.78,28.9
 GBR,United Kingdom,DAC member,2023,19072.68,20314.01,20.31,0.58,grant equivalent,18615.65,19827.24,,5657.13,27.8
 GBR,United Kingdom,DAC member,2024,17991.79,17991.79,17.99,0.5,grant equivalent,16269.51,16269.51,,3612.25,20.1
-GBR,United Kingdom,DAC member,2025,17175.72,16045.18,16.05,0.43,grant equivalent,16365.1,15287.91,,2947.41,18.4
+GBR,United Kingdom,DAC member,2025,17253.03,16117.4,16.12,0.44,grant equivalent,16416.9,15336.3,,2957.9,18.4
 GRC,Greece,DAC member,1996,183.52,224.44,0.22,0.15,net disbursements,183.52,224.44,0.15,,
 GRC,Greece,DAC member,1997,172.64,227.39,0.23,0.14,net disbursements,172.64,227.39,0.14,,
 GRC,Greece,DAC member,1998,179.42,259.61,0.26,0.15,net disbursements,179.42,259.61,0.15,,
@@ -1212,7 +1213,7 @@ GRC,Greece,DAC member,2021,340.85,363.39,0.36,0.16,grant equivalent,340.85,363.3
 GRC,Greece,DAC member,2022,360.44,406.58,0.41,0.17,grant equivalent,360.44,406.58,,82.36,20.3
 GRC,Greece,DAC member,2023,334.32,345.12,0.35,0.14,grant equivalent,334.32,345.12,,51.82,15
 GRC,Greece,DAC member,2024,372.12,372.12,0.37,0.15,grant equivalent,372.12,372.12,,46.24,12.4
-GRC,Greece,DAC member,2025,357.8,331.5,0.33,0.13,grant equivalent,357.8,331.5,,46.67,14.1
+GRC,Greece,DAC member,2025,377.35,349.61,0.35,0.14,grant equivalent,377.35,349.61,,62.44,17.9
 HRV,Croatia,other provider,2012,21.36,25.06,0.03,0.04,net disbursements,21.36,25.06,0.04,,
 HRV,Croatia,other provider,2013,45.08,50.83,0.05,0.08,net disbursements,45.08,50.83,0.08,,
 HRV,Croatia,other provider,2014,72.09,81.24,0.08,0.13,net disbursements,72.09,81.24,0.13,4.11,5.1
@@ -1226,7 +1227,7 @@ HRV,Croatia,other provider,2021,87.77,102.25,0.1,0.13,grant equivalent,87.77,102
 HRV,Croatia,other provider,2022,138.22,167.64,0.17,0.19,grant equivalent,138.22,167.64,,43.6,26
 HRV,Croatia,other provider,2023,178.2,186.23,0.19,0.21,grant equivalent,178.2,186.23,,33.34,17.9
 HRV,Croatia,other provider,2024,223.72,223.72,0.22,0.24,grant equivalent,223.72,223.72,,32.64,14.6
-HRV,Croatia,other provider,2025,225.61,208.28,0.21,0.24,grant equivalent,225.61,208.28,,26.88,12.9
+HRV,Croatia,other provider,2025,254.52,234.97,0.23,0.24,grant equivalent,254.52,234.97,,42.27,18
 HUN,Hungary,DAC member,1975,29,119.81,0.12,,net disbursements,29,119.81,,,
 HUN,Hungary,DAC member,1976,57.7,230.82,0.23,,net disbursements,57.7,230.82,,,
 HUN,Hungary,DAC member,1977,50.12,184.71,0.18,,net disbursements,50.12,184.71,,,
@@ -1267,7 +1268,7 @@ HUN,Hungary,DAC member,2021,435.06,508.85,0.51,0.28,grant equivalent,435.06,508.
 HUN,Hungary,DAC member,2022,371.28,468.28,0.47,0.26,grant equivalent,371.28,468.28,,,
 HUN,Hungary,DAC member,2023,267.62,277.95,0.28,0.13,grant equivalent,256.61,266.52,,2.06,0.7
 HUN,Hungary,DAC member,2024,189.62,189.62,0.19,0.09,grant equivalent,204.14,204.14,,0.5,0.3
-HUN,Hungary,DAC member,2025,303.36,276.33,0.28,0.14,grant equivalent,323.65,294.81,,3.63,1.3
+HUN,Hungary,DAC member,2025,302.24,275.31,0.28,0.14,grant equivalent,318.68,290.28,,3.63,1.3
 IRL,Ireland,DAC member,1974,6.04,39.62,0.04,0.09,net disbursements,6.04,39.62,0.09,,
 IRL,Ireland,DAC member,1975,7.6,43.85,0.04,0.09,net disbursements,7.6,43.85,0.09,,
 IRL,Ireland,DAC member,1976,8.42,49.46,0.05,0.1,net disbursements,8.42,49.46,0.1,,
@@ -1319,7 +1320,7 @@ IRL,Ireland,DAC member,2021,1154.89,1233.96,1.23,0.3,grant equivalent,1154.89,12
 IRL,Ireland,DAC member,2022,2410.23,2680.68,2.68,0.63,grant equivalent,2410.23,2680.68,,1340.71,50
 IRL,Ireland,DAC member,2023,2816.59,2944.85,2.94,0.67,grant equivalent,2816.59,2944.85,,1540.28,52.3
 IRL,Ireland,DAC member,2024,2541.61,2541.61,2.54,0.56,grant equivalent,2541.61,2541.61,,1067.75,42
-IRL,Ireland,DAC member,2025,2094.38,1968.65,1.97,0.42,grant equivalent,2094.38,1968.65,,561.72,28.5
+IRL,Ireland,DAC member,2025,2118.88,1991.68,1.99,0.44,grant equivalent,2118.88,1991.68,,584.78,29.4
 ISL,Iceland,DAC member,1990,1.88,3.88,0,,net disbursements,1.88,3.88,,,
 ISL,Iceland,DAC member,1991,8,15.41,0.02,,net disbursements,8,15.41,,,
 ISL,Iceland,DAC member,1992,4.92,8.93,0.01,,net disbursements,4.92,8.93,,,
@@ -1353,7 +1354,7 @@ ISL,Iceland,DAC member,2021,70.84,79.16,0.08,0.28,grant equivalent,70.84,79.16,,
 ISL,Iceland,DAC member,2022,94.38,103.26,0.1,0.34,grant equivalent,94.38,103.26,,6.98,6.8
 ISL,Iceland,DAC member,2023,110.76,117.37,0.12,0.35,grant equivalent,110.76,117.37,,10.19,8.7
 ISL,Iceland,DAC member,2024,110.19,110.19,0.11,0.33,grant equivalent,110.19,110.19,,7.13,6.5
-ISL,Iceland,DAC member,2025,129.68,114.19,0.11,0.34,grant equivalent,129.68,114.19,,6.1,5.3
+ISL,Iceland,DAC member,2025,126.36,111.26,0.11,0.33,grant equivalent,126.36,111.26,,4.19,3.8
 ISR,Israel,other provider,1997,89.25,153,0.15,,net disbursements,89.25,153,,,
 ISR,Israel,other provider,1998,87.07,153.97,0.15,,net disbursements,87.07,153.97,,,
 ISR,Israel,other provider,1999,113.53,205.91,0.21,,net disbursements,113.53,205.91,,,
@@ -1382,7 +1383,7 @@ ISR,Israel,other provider,2021,408.95,412.68,0.41,0.09,grant equivalent,408.95,4
 ISR,Israel,other provider,2022,493.74,493.81,0.49,0.09,grant equivalent,493.74,493.81,,195.84,39.7
 ISR,Israel,other provider,2023,464.45,487.41,0.49,0.08,grant equivalent,464.45,487.41,,200.22,41.1
 ISR,Israel,other provider,2024,314.62,314.62,0.31,0.06,grant equivalent,314.62,314.62,,105.65,33.6
-ISR,Israel,other provider,2025,308.75,283.4,0.28,0.05,grant equivalent,308.75,283.4,,,
+ISR,Israel,other provider,2025,349.59,320.88,0.32,0.06,grant equivalent,349.59,320.88,,98.14,30.6
 ITA,Italy,DAC member,1960,76.6,1042.68,1.04,0.22,net disbursements,76.6,1042.68,0.22,,
 ITA,Italy,DAC member,1961,59.6,789.57,0.79,0.15,net disbursements,59.6,789.57,0.15,,
 ITA,Italy,DAC member,1962,80.1,1002.6,1,0.18,net disbursements,80.1,1002.6,0.18,,
@@ -1448,7 +1449,7 @@ ITA,Italy,DAC member,2021,6084.2,6232.89,6.23,0.29,grant equivalent,6270.83,6424
 ITA,Italy,DAC member,2022,6632.23,7385.2,7.39,0.33,grant equivalent,6692.3,7452.09,,1647.84,22.3
 ITA,Italy,DAC member,2023,6121.17,6242.18,6.24,0.27,grant equivalent,6016.12,6135.06,,1692.86,27.1
 ITA,Italy,DAC member,2024,6840.92,6840.92,6.84,0.29,grant equivalent,6878.26,6878.26,,1823.92,26.7
-ITA,Italy,DAC member,2025,7282.68,6843.23,6.84,0.3,grant equivalent,8124.81,7634.54,,1410.61,20.6
+ITA,Italy,DAC member,2025,7404.95,6958.12,6.96,0.3,grant equivalent,8254.31,7756.23,,1464.06,21
 JPN,Japan,DAC member,1960,105.1,1075.16,1.08,0.24,net disbursements,105.1,1075.16,0.24,,
 JPN,Japan,DAC member,1961,107.8,1024.69,1.02,0.2,net disbursements,107.8,1024.69,0.2,,
 JPN,Japan,DAC member,1962,85.3,775.29,0.78,0.14,net disbursements,85.3,775.29,0.14,,
@@ -1514,7 +1515,7 @@ JPN,Japan,DAC member,2021,17635.87,13767.55,13.77,0.34,grant equivalent,15767,12
 JPN,Japan,DAC member,2022,17499.91,16292.62,16.29,0.39,grant equivalent,16747.32,15591.95,,50.24,0.3
 JPN,Japan,DAC member,2023,19600.37,18745.08,18.75,0.44,grant equivalent,18661.91,17847.57,,33.69,0.2
 JPN,Japan,DAC member,2024,16493.53,16493.53,16.49,0.37,grant equivalent,15245.86,15245.86,,9.69,0.1
-JPN,Japan,DAC member,2025,16217.98,15562.46,15.56,0.35,grant equivalent,13523.58,12976.96,,33.61,0.2
+JPN,Japan,DAC member,2025,16247.02,15590.33,15.59,0.35,grant equivalent,13549.36,13001.7,,23.44,0.2
 KAZ,Kazakhstan,other provider,2013,8.49,9.08,0.01,0,net disbursements,8.49,9.08,0,,
 KAZ,Kazakhstan,other provider,2014,33.37,35.73,0.04,0.02,net disbursements,33.37,35.73,0.02,,
 KAZ,Kazakhstan,other provider,2015,42.96,50.91,0.05,0.02,net disbursements,42.96,50.91,0.02,,
@@ -1527,6 +1528,7 @@ KAZ,Kazakhstan,other provider,2021,43.56,45.48,0.05,0.03,grant equivalent,43.56,
 KAZ,Kazakhstan,other provider,2022,36.86,39.63,0.04,0.02,grant equivalent,36.86,39.63,,,
 KAZ,Kazakhstan,other provider,2023,31.69,32.44,0.03,0.01,grant equivalent,31.69,32.44,,,
 KAZ,Kazakhstan,other provider,2024,50.35,50.35,0.05,0.02,grant equivalent,50.35,50.35,,,
+KAZ,Kazakhstan,other provider,2025,40.38,38.39,0.04,0.01,grant equivalent,40.38,38.39,,,
 KOR,Korea,DAC member,1987,23.51,47.51,0.05,0.02,net disbursements,23.51,47.51,0.02,,
 KOR,Korea,DAC member,1988,34,56.8,0.06,0.02,net disbursements,34,56.8,0.02,,
 KOR,Korea,DAC member,1989,33.81,48.85,0.05,0.02,net disbursements,33.81,48.85,0.02,,
@@ -1565,7 +1567,7 @@ KOR,Korea,DAC member,2021,2872.51,2606.47,2.61,0.16,grant equivalent,2997.85,272
 KOR,Korea,DAC member,2022,2809.54,2825.59,2.83,0.17,grant equivalent,2906.26,2922.86,,10.86,0.4
 KOR,Korea,DAC member,2023,3160.26,3150.04,3.15,0.17,grant equivalent,3296.49,3285.83,,1.27,0
 KOR,Korea,DAC member,2024,4030.76,4030.76,4.03,0.21,grant equivalent,4233.52,4233.52,,1.23,0
-KOR,Korea,DAC member,2025,3874.52,3936.65,3.94,0.2,grant equivalent,3922.97,3985.88,,1.3,0
+KOR,Korea,DAC member,2025,3846.46,3908.14,3.91,0.2,grant equivalent,3885.75,3948.06,,31.78,0.8
 KWT,Kuwait,other provider,1970,147.6,1036.88,1.04,,net disbursements,147.6,1036.88,,,
 KWT,Kuwait,other provider,1971,102.54,675.18,0.68,,net disbursements,102.54,675.18,,,
 KWT,Kuwait,other provider,1972,152.75,911.73,0.91,,net disbursements,152.75,911.73,,,
@@ -1621,7 +1623,7 @@ KWT,Kuwait,other provider,2021,443.4,462.95,0.46,0.29,grant equivalent,466.71,48
 KWT,Kuwait,other provider,2022,263.81,283.58,0.28,0.16,grant equivalent,189.52,203.73,,,
 KWT,Kuwait,other provider,2023,82.36,84.33,0.08,0.04,grant equivalent,11.04,11.3,,,
 KWT,Kuwait,other provider,2024,259.46,259.46,0.26,0.13,grant equivalent,177.37,177.37,,,
-KWT,Kuwait,other provider,2025,217.57,206.83,0.21,0.11,grant equivalent,40.53,38.53,,,
+KWT,Kuwait,other provider,2025,265.75,252.63,0.25,0.14,grant equivalent,103.11,98.02,,,
 LIE,Liechtenstein,other provider,2007,17.97,20.55,0.02,0.44,net disbursements,17.97,20.55,0.44,,
 LIE,Liechtenstein,other provider,2008,23.69,25.87,0.03,0.52,net disbursements,23.69,25.87,0.52,,
 LIE,Liechtenstein,other provider,2009,26.24,29.7,0.03,0.68,net disbursements,26.24,29.7,0.68,,
@@ -1640,7 +1642,7 @@ LIE,Liechtenstein,other provider,2021,26.56,27.73,0.03,,grant equivalent,26.56,2
 LIE,Liechtenstein,other provider,2022,31.2,33.54,0.03,,grant equivalent,31.2,33.54,,5.01,14.9
 LIE,Liechtenstein,other provider,2023,37.53,38.42,0.04,,grant equivalent,37.53,38.42,,9.26,24.1
 LIE,Liechtenstein,other provider,2024,41.36,41.36,0.04,,grant equivalent,41.36,41.36,,12.36,29.9
-LIE,Liechtenstein,other provider,2025,40.79,38.78,0.04,,grant equivalent,40.79,38.78,,,
+LIE,Liechtenstein,other provider,2025,39.72,37.76,0.04,,grant equivalent,39.72,37.76,,4.69,12.4
 LTU,Lithuania,DAC member,2001,1.75,5.23,0.01,,net disbursements,1.75,5.23,,,
 LTU,Lithuania,DAC member,2002,1.64,4.49,0,,net disbursements,1.64,4.49,,,
 LTU,Lithuania,DAC member,2003,1.91,4.39,0,0.01,net disbursements,1.91,4.39,0.01,,
@@ -1665,7 +1667,7 @@ LTU,Lithuania,DAC member,2021,86.39,103.49,0.1,0.14,grant equivalent,86.39,103.4
 LTU,Lithuania,DAC member,2022,243.26,283.85,0.28,0.36,grant equivalent,243.26,283.85,,86.44,30.5
 LTU,Lithuania,DAC member,2023,213.42,220.23,0.22,0.3,grant equivalent,213.42,220.23,,36.39,16.5
 LTU,Lithuania,DAC member,2024,196.89,196.89,0.2,0.24,grant equivalent,196.89,196.89,,13.81,7
-LTU,Lithuania,DAC member,2025,192.33,177.79,0.18,0.21,grant equivalent,192.33,177.79,,15.88,8.9
+LTU,Lithuania,DAC member,2025,201.49,186.26,0.19,0.22,grant equivalent,201.49,186.26,,11.74,6.3
 LUX,Luxembourg,DAC member,1980,5,16.99,0.02,0.11,net disbursements,5,16.99,0.11,,
 LUX,Luxembourg,DAC member,1981,5,20.12,0.02,0.13,net disbursements,5,20.12,0.13,,
 LUX,Luxembourg,DAC member,1982,4,17.88,0.02,0.1,net disbursements,4,17.88,0.1,,
@@ -1711,7 +1713,7 @@ LUX,Luxembourg,DAC member,2021,539.37,583.36,0.58,0.99,grant equivalent,539.37,5
 LUX,Luxembourg,DAC member,2022,530.12,604.6,0.6,1,grant equivalent,530.12,604.6,,,
 LUX,Luxembourg,DAC member,2023,580.31,600.78,0.6,0.99,grant equivalent,580.31,600.78,,,
 LUX,Luxembourg,DAC member,2024,596.48,596.48,0.6,1,grant equivalent,596.48,596.48,,0.1,0
-LUX,Luxembourg,DAC member,2025,694.21,649.75,0.65,0.99,grant equivalent,694.21,649.75,,0.07,0
+LUX,Luxembourg,DAC member,2025,694.16,649.71,0.65,0.99,grant equivalent,694.16,649.71,,0.07,0
 LVA,Latvia,DAC member,2002,1.5,4,0,,net disbursements,1.5,4,,,
 LVA,Latvia,DAC member,2003,0.88,2.08,0,0.01,net disbursements,0.88,2.08,0.01,,
 LVA,Latvia,DAC member,2004,8.33,17.44,0.02,0.06,net disbursements,8.33,17.44,0.06,,
@@ -1735,12 +1737,12 @@ LVA,Latvia,DAC member,2021,47.62,53.96,0.05,0.12,grant equivalent,47.62,53.96,,2
 LVA,Latvia,DAC member,2022,144.4,167.74,0.17,0.36,grant equivalent,144.4,167.74,,77.89,46.4
 LVA,Latvia,DAC member,2023,140.93,143.86,0.14,0.34,grant equivalent,140.93,143.86,,45.18,31.4
 LVA,Latvia,DAC member,2024,88.24,88.24,0.09,0.22,grant equivalent,88.24,88.24,,14.78,16.7
-LVA,Latvia,DAC member,2025,86.51,80.27,0.08,0.18,grant equivalent,86.51,80.27,,19.34,24.1
+LVA,Latvia,DAC member,2025,99.02,91.88,0.09,0.2,grant equivalent,99.02,91.88,,19.34,21
 MCO,Monaco,other provider,2021,24.7,25.79,0.03,0.29,grant equivalent,24.7,25.79,,,
 MCO,Monaco,other provider,2022,23.8,25.58,0.03,0.27,grant equivalent,23.8,25.58,,,
 MCO,Monaco,other provider,2023,25.9,26.52,0.03,0.26,grant equivalent,25.9,26.52,,0.02,0.1
 MCO,Monaco,other provider,2024,28.59,28.59,0.03,0.26,grant equivalent,28.59,28.59,,0.01,0
-MCO,Monaco,other provider,2025,33.29,31.65,0.03,,grant equivalent,33.29,31.65,,,
+MCO,Monaco,other provider,2025,33.34,31.7,0.03,,grant equivalent,33.34,31.7,,,
 MLT,Malta,other provider,2009,13.69,15.5,0.02,0.18,net disbursements,13.69,15.5,0.18,,
 MLT,Malta,other provider,2010,13.8,15.47,0.02,0.18,net disbursements,13.8,15.47,0.18,,
 MLT,Malta,other provider,2011,19.96,21.11,0.02,0.25,net disbursements,19.96,21.11,0.25,,
@@ -1753,11 +1755,11 @@ MLT,Malta,other provider,2017,24.99,29.32,0.03,0.21,net disbursements,24.99,29.3
 MLT,Malta,other provider,2018,32.93,37.1,0.04,0.25,grant equivalent,32.93,37.1,,17.93,48.3
 MLT,Malta,other provider,2019,41.01,46.94,0.05,0.3,grant equivalent,41.01,46.94,,25.86,55.1
 MLT,Malta,other provider,2020,53.4,59.28,0.06,0.4,grant equivalent,53.4,59.28,,43.57,73.5
-MLT,Malta,other provider,2021,52.21,54.51,0.05,0.32,grant equivalent,52.21,54.51,,41.7,76.5
+MLT,Malta,other provider,2021,52.21,54.51,0.05,,grant equivalent,52.21,54.51,,41.7,76.5
 MLT,Malta,other provider,2022,60.2,64.71,0.06,0.36,grant equivalent,60.2,64.71,,38.52,59.5
 MLT,Malta,other provider,2023,65.68,67.25,0.07,0.34,grant equivalent,65.68,67.25,,44.93,66.8
 MLT,Malta,other provider,2024,63.9,63.9,0.06,0.29,grant equivalent,63.9,63.9,,24.7,38.7
-MLT,Malta,other provider,2025,51.1,48.58,0.05,0.21,grant equivalent,51.1,48.58,,10.52,21.7
+MLT,Malta,other provider,2025,54.54,51.85,0.05,0.22,grant equivalent,54.54,51.85,,12.21,23.5
 NLD,Netherlands,DAC member,1960,35.3,596.19,0.6,0.31,net disbursements,35.3,596.19,0.31,,
 NLD,Netherlands,DAC member,1961,55.9,887.74,0.89,0.45,net disbursements,55.9,887.74,0.45,,
 NLD,Netherlands,DAC member,1962,65,989.92,0.99,0.49,net disbursements,65,989.92,0.49,,
@@ -1823,7 +1825,7 @@ NLD,Netherlands,DAC member,2021,5287.54,5771.75,5.77,0.52,grant equivalent,5265.
 NLD,Netherlands,DAC member,2022,6469.96,7481.03,7.48,0.67,grant equivalent,6450.17,7458.15,,1093.35,14.6
 NLD,Netherlands,DAC member,2023,7361.15,7786.38,7.79,0.66,grant equivalent,7266.23,7685.98,,1371.48,17.6
 NLD,Netherlands,DAC member,2024,7522.38,7522.38,7.52,0.62,grant equivalent,7444.38,7444.38,,1382.72,18.4
-NLD,Netherlands,DAC member,2025,7686.11,7150.61,7.15,0.58,grant equivalent,7580.35,7052.22,,985.03,13.8
+NLD,Netherlands,DAC member,2025,7680.03,7144.96,7.14,0.58,grant equivalent,7567.19,7039.98,,985.02,13.8
 NOR,Norway,DAC member,1960,5.2,72.89,0.07,0.11,net disbursements,5.2,72.89,0.11,,
 NOR,Norway,DAC member,1961,6.8,92.97,0.09,0.14,net disbursements,6.8,92.97,0.14,,
 NOR,Norway,DAC member,1962,7.3,95.2,0.1,0.14,net disbursements,7.3,95.2,0.14,,
@@ -1889,7 +1891,7 @@ NOR,Norway,DAC member,2021,4672.97,4255.06,4.26,0.93,grant equivalent,4672.97,42
 NOR,Norway,DAC member,2022,5160.98,4094.57,4.09,0.86,grant equivalent,5160.98,4094.57,,409.68,10
 NOR,Norway,DAC member,2023,5547.97,5437.31,5.44,1.09,grant equivalent,5292.93,5187.36,,419.19,7.7
 NOR,Norway,DAC member,2024,5178.59,5178.59,5.18,1.02,grant equivalent,4905.27,4905.27,,371.79,7.2
-NOR,Norway,DAC member,2025,5666.94,5267.96,5.27,1.03,grant equivalent,5156.78,4793.71,,261.89,5
+NOR,Norway,DAC member,2025,5667.35,5268.34,5.27,1.03,grant equivalent,5157.18,4794.09,,261.9,5
 NZL,New Zealand,DAC member,1961,9,107.88,0.11,0.23,net disbursements,9,107.88,0.23,,
 NZL,New Zealand,DAC member,1962,7.5,84.98,0.08,0.18,net disbursements,7.5,84.98,0.18,,
 NZL,New Zealand,DAC member,1963,8.1,88.29,0.09,0.18,net disbursements,8.1,88.29,0.18,,
@@ -1954,7 +1956,7 @@ NZL,New Zealand,DAC member,2021,685.26,676.6,0.68,0.28,grant equivalent,685.26,6
 NZL,New Zealand,DAC member,2022,515.23,536.46,0.54,0.22,grant equivalent,515.23,536.46,,14.58,2.7
 NZL,New Zealand,DAC member,2023,763.91,782.83,0.78,0.31,grant equivalent,763.91,782.83,,13.53,1.7
 NZL,New Zealand,DAC member,2024,782.92,782.92,0.78,0.32,grant equivalent,782.92,782.92,,13.61,1.7
-NZL,New Zealand,DAC member,2025,681.14,682.6,0.68,0.27,grant equivalent,681.14,682.6,,13.52,2
+NZL,New Zealand,DAC member,2025,677.46,678.92,0.68,0.27,grant equivalent,677.46,678.92,,13.52,2
 POL,Poland,DAC member,1975,32.2,133.03,0.13,,net disbursements,32.2,133.03,,,
 POL,Poland,DAC member,1976,31.2,124.81,0.12,,net disbursements,31.2,124.81,,,
 POL,Poland,DAC member,1977,21,77.39,0.08,,net disbursements,21,77.39,,,
@@ -1999,7 +2001,7 @@ POL,Poland,DAC member,2021,983.51,1201.13,1.2,0.15,grant equivalent,971.22,1186.
 POL,Poland,DAC member,2022,3496.23,4470.98,4.47,0.53,grant equivalent,3481.28,4451.86,,2804.96,62.7
 POL,Poland,DAC member,2023,2580.38,2825.91,2.83,0.33,grant equivalent,2571.07,2815.72,,1457.41,51.6
 POL,Poland,DAC member,2024,1840.1,1840.1,1.84,0.21,grant equivalent,1829.92,1829.92,,393.65,21.4
-POL,Poland,DAC member,2025,1620.88,1491.22,1.49,0.16,grant equivalent,1607.88,1479.26,,202.4,13.6
+POL,Poland,DAC member,2025,1746.27,1606.58,1.61,0.17,grant equivalent,1733.27,1594.62,,292.31,18.2
 PRT,Portugal,DAC member,1980,4,16.6,0.02,0.02,net disbursements,4,16.6,0.02,,
 PRT,Portugal,DAC member,1981,6,26.06,0.03,0.03,net disbursements,6,26.06,0.03,,
 PRT,Portugal,DAC member,1982,4,18.58,0.02,0.02,net disbursements,4,18.58,0.02,,
@@ -2045,7 +2047,7 @@ PRT,Portugal,DAC member,2021,458.55,497.64,0.5,0.18,grant equivalent,446.59,484.
 PRT,Portugal,DAC member,2022,522.4,605.28,0.61,0.21,grant equivalent,439.22,508.91,,16.46,2.7
 PRT,Portugal,DAC member,2023,529.07,554.65,0.55,0.19,grant equivalent,454.87,476.87,,9.56,1.7
 PRT,Portugal,DAC member,2024,654.18,654.18,0.65,0.22,grant equivalent,571.55,571.55,,22.97,3.5
-PRT,Portugal,DAC member,2025,603.3,557.97,0.56,0.19,grant equivalent,528.29,488.59,,14.19,2.5
+PRT,Portugal,DAC member,2025,603.3,557.97,0.56,0.18,grant equivalent,528.29,488.59,,14.19,2.5
 QAT,Qatar,other provider,1973,92.82,478.02,0.48,,net disbursements,92.82,478.02,,,
 QAT,Qatar,other provider,1974,183.9,861.21,0.86,,net disbursements,183.9,861.21,,,
 QAT,Qatar,other provider,1975,272.32,1125.06,1.13,,net disbursements,272.32,1125.06,,,
@@ -2073,7 +2075,7 @@ QAT,Qatar,other provider,2021,675.36,705.14,0.71,0.38,grant equivalent,675.36,70
 QAT,Qatar,other provider,2022,832.21,894.58,0.89,0.37,grant equivalent,834.77,897.34,,,
 QAT,Qatar,other provider,2023,695.54,712.15,0.71,0.34,grant equivalent,709.01,725.94,,,
 QAT,Qatar,other provider,2024,701.92,701.92,0.7,0.34,grant equivalent,713.38,713.38,,0.04,0
-QAT,Qatar,other provider,2025,911.19,866.2,0.87,0.43,grant equivalent,920.78,875.32,,,
+QAT,Qatar,other provider,2025,1015.12,965,0.97,0.48,grant equivalent,1024.72,974.13,,,
 ROU,Romania,other provider,2008,122.86,134.16,0.13,0.09,net disbursements,122.86,134.16,0.09,,
 ROU,Romania,other provider,2009,152.54,172.66,0.17,0.08,net disbursements,152.54,172.66,0.08,,
 ROU,Romania,other provider,2010,114.26,128.1,0.13,0.07,net disbursements,114.26,128.1,0.07,,
@@ -2091,7 +2093,7 @@ ROU,Romania,other provider,2021,417.26,520.76,0.52,0.15,grant equivalent,417.26,
 ROU,Romania,other provider,2022,411.9,516.91,0.52,0.14,grant equivalent,411.9,516.91,,19.23,3.7
 ROU,Romania,other provider,2023,547.91,597.14,0.6,0.16,grant equivalent,547.91,597.14,,124.47,20.8
 ROU,Romania,other provider,2024,586.99,586.99,0.59,0.16,grant equivalent,586.99,586.99,,47.83,8.1
-ROU,Romania,other provider,2025,563.03,514.18,0.51,0.14,grant equivalent,563.03,514.18,,1.84,0.4
+ROU,Romania,other provider,2025,564.15,515.2,0.52,0.14,grant equivalent,564.15,515.2,,4.25,0.8
 SAU,Saudi Arabia,other provider,1966,297.61,2297.4,2.3,,net disbursements,297.61,2297.4,,,
 SAU,Saudi Arabia,other provider,1970,172.2,1209.69,1.21,,net disbursements,172.2,1209.69,,,
 SAU,Saudi Arabia,other provider,1971,213.3,1404.49,1.4,,net disbursements,213.3,1404.49,,,
@@ -2148,6 +2150,7 @@ SAU,Saudi Arabia,other provider,2021,7237.8,7556.97,7.56,1.01,grant equivalent,7
 SAU,Saudi Arabia,other provider,2022,6628.3,7125.12,7.13,0.59,grant equivalent,6332.09,6806.7,,5.37,0.1
 SAU,Saudi Arabia,other provider,2023,5471.1,5601.7,5.6,0.51,grant equivalent,5208.04,5332.37,,,
 SAU,Saudi Arabia,other provider,2024,5553.68,5553.68,5.55,0.45,grant equivalent,5276.62,5276.62,,,
+SAU,Saudi Arabia,other provider,2025,3047.56,2897.09,2.9,0.24,grant equivalent,2753.2,2617.27,,,
 SVK,Slovak Republic,DAC member,1999,7.36,22.31,0.02,0.04,net disbursements,7.36,22.31,0.04,,
 SVK,Slovak Republic,DAC member,2000,5.86,18.1,0.02,0.03,net disbursements,5.86,18.1,0.03,,
 SVK,Slovak Republic,DAC member,2001,8.28,25.36,0.03,0.04,net disbursements,8.28,25.36,0.04,,
@@ -2174,7 +2177,7 @@ SVK,Slovak Republic,DAC member,2021,155.28,173.4,0.17,0.14,grant equivalent,155.
 SVK,Slovak Republic,DAC member,2022,171.88,201.09,0.2,0.15,grant equivalent,171.88,201.09,,1.54,0.8
 SVK,Slovak Republic,DAC member,2023,175.45,181.44,0.18,0.14,grant equivalent,175.45,181.44,,1.6,0.9
 SVK,Slovak Republic,DAC member,2024,197.57,197.57,0.2,0.14,grant equivalent,197.57,197.57,,1.09,0.6
-SVK,Slovak Republic,DAC member,2025,199.89,184.95,0.18,0.13,grant equivalent,199.89,184.95,,0.92,0.5
+SVK,Slovak Republic,DAC member,2025,203.48,188.27,0.19,0.14,grant equivalent,203.48,188.27,,0.92,0.5
 SVN,Slovenia,DAC member,2005,34.67,48.35,0.05,0.11,net disbursements,34.67,48.35,0.11,,
 SVN,Slovenia,DAC member,2006,44.01,59.48,0.06,0.12,net disbursements,44.01,59.48,0.12,,
 SVN,Slovenia,DAC member,2007,54.14,64.37,0.06,0.12,net disbursements,54.14,64.37,0.12,,
@@ -2195,7 +2198,7 @@ SVN,Slovenia,DAC member,2021,116.19,128.76,0.13,0.19,grant equivalent,116.19,128
 SVN,Slovenia,DAC member,2022,168.71,197.46,0.2,0.29,grant equivalent,168.7,197.45,,30.42,15.4
 SVN,Slovenia,DAC member,2023,163.67,169.38,0.17,0.24,grant equivalent,163.67,169.38,,18.57,11
 SVN,Slovenia,DAC member,2024,164.85,164.85,0.16,0.23,grant equivalent,164.85,164.85,,6.9,4.2
-SVN,Slovenia,DAC member,2025,170.52,157.97,0.16,0.22,grant equivalent,170.52,157.97,,7.15,4.5
+SVN,Slovenia,DAC member,2025,172.4,159.71,0.16,0.22,grant equivalent,172.4,159.71,,7.15,4.5
 SWE,Sweden,DAC member,1960,6.7,55.73,0.06,0.05,net disbursements,6.7,55.73,0.05,,
 SWE,Sweden,DAC member,1961,8.4,67.87,0.07,0.06,net disbursements,8.4,67.87,0.06,,
 SWE,Sweden,DAC member,1962,18.5,143.37,0.14,0.12,net disbursements,18.5,143.37,0.12,,
@@ -2261,7 +2264,7 @@ SWE,Sweden,DAC member,2021,5937.58,5571.89,5.57,0.91,grant equivalent,5937.58,55
 SWE,Sweden,DAC member,2022,5463.76,5699.68,5.7,0.89,grant equivalent,5463.77,5699.69,,400.96,7
 SWE,Sweden,DAC member,2023,5621.87,5810.9,5.81,0.93,grant equivalent,5481.92,5666.25,,262.23,4.5
 SWE,Sweden,DAC member,2024,5003.48,5003.48,5,0.79,grant equivalent,4828.97,4828.97,,129.35,2.6
-SWE,Sweden,DAC member,2025,5956.46,5483.51,5.48,0.85,grant equivalent,5769.22,5311.13,,174.57,3.2
+SWE,Sweden,DAC member,2025,5942.71,5470.85,5.47,0.84,grant equivalent,5755.47,5298.47,,174.57,3.2
 THA,Thailand,other provider,2006,73.73,90.5,0.09,0.04,net disbursements,73.73,90.5,0.04,,
 THA,Thailand,other provider,2007,66.91,76.52,0.08,0.04,net disbursements,66.91,76.52,0.04,,
 THA,Thailand,other provider,2008,177.02,193.31,0.19,0.09,net disbursements,177.02,193.31,0.09,,
@@ -2318,7 +2321,7 @@ TUR,Türkiye,other provider,2021,7711.15,10908.08,10.91,0.96,grant equivalent,77
 TUR,Türkiye,other provider,2022,7116.21,9623.02,9.62,0.79,grant equivalent,7116.21,9623.02,,1598.75,16.6
 TUR,Türkiye,other provider,2023,6842.84,7896.38,7.9,0.62,grant equivalent,6842.84,7896.38,,317.13,4
 TUR,Türkiye,other provider,2024,7397.5,7397.5,7.4,0.56,grant equivalent,7397.5,7397.5,,486.92,6.6
-TUR,Türkiye,other provider,2025,7522.35,6733.76,6.73,0.5,grant equivalent,7522.35,6733.76,,,
+TUR,Türkiye,other provider,2025,7542,6751.36,6.75,0.48,grant equivalent,7542,6751.36,,0.22,0
 TWN,Chinese Taipei,other provider,1988,15.53,28.15,0.03,,net disbursements,15.53,28.15,,,
 TWN,Chinese Taipei,other provider,1989,20.59,37.03,0.04,,net disbursements,20.59,37.03,,,
 TWN,Chinese Taipei,other provider,1990,24.51,40.19,0.04,,net disbursements,24.51,40.19,,,
@@ -2348,10 +2351,10 @@ TWN,Chinese Taipei,other provider,2018,298.3,336.14,0.34,0.05,grant equivalent,2
 TWN,Chinese Taipei,other provider,2019,312,357.1,0.36,0.05,grant equivalent,315.85,361.51,,,
 TWN,Chinese Taipei,other provider,2020,406.35,451.11,0.45,0.06,grant equivalent,504.16,559.7,,,
 TWN,Chinese Taipei,other provider,2021,320.97,335.12,0.34,0.04,grant equivalent,328.9,343.4,,,
-TWN,Chinese Taipei,other provider,2022,383.59,412.34,0.41,0.05,grant equivalent,,,,,
+TWN,Chinese Taipei,other provider,2022,383.59,412.34,0.41,,grant equivalent,,,,,
 TWN,Chinese Taipei,other provider,2023,468.45,479.63,0.48,0.06,grant equivalent,471.48,482.74,,0.03,0
 TWN,Chinese Taipei,other provider,2024,403.46,403.46,0.4,0.05,grant equivalent,381.24,381.24,,0.02,0
-TWN,Chinese Taipei,other provider,2025,445.7,423.69,0.42,0.05,grant equivalent,398.25,378.59,,,
+TWN,Chinese Taipei,other provider,2025,516.2,490.71,0.49,0.05,grant equivalent,464.64,441.7,,,
 USA,United States,DAC member,1960,2759.8,22339.24,22.34,0.54,net disbursements,2759.8,22339.24,0.54,,
 USA,United States,DAC member,1961,3026.1,24237.16,24.24,0.57,net disbursements,3026.1,24237.16,0.57,,
 USA,United States,DAC member,1962,3317.2,26249.72,26.25,0.58,net disbursements,3317.2,26249.72,0.58,,
@@ -2417,7 +2420,7 @@ USA,United States,DAC member,2021,47804.8,54417.74,54.42,0.2,grant equivalent,47
 USA,United States,DAC member,2022,60522.41,64319.85,64.32,0.23,grant equivalent,60328.68,64113.96,,8272.02,12.9
 USA,United States,DAC member,2023,64572.17,66175.09,66.18,0.24,grant equivalent,64461.91,66062.09,,7125.1,10.8
 USA,United States,DAC member,2024,65475.37,65475.37,65.48,0.23,grant equivalent,65336.79,65336.79,,6988.28,10.7
-USA,United States,DAC member,2025,28953.61,28195.7,28.2,0.09,grant equivalent,29021.89,28262.19,,5392.8,19.1
+USA,United States,DAC member,2025,33320.71,32448.48,32.45,0.11,grant equivalent,33367.54,32494.09,,4090.63,12.6
 WXDAC,Non-DAC providers (total),aggregate,1966,297.61,2297.4,2.3,,net disbursements,297.61,2297.4,,,
 WXDAC,Non-DAC providers (total),aggregate,1970,385.37,2707.19,2.71,,net disbursements,385.37,2707.19,,,
 WXDAC,Non-DAC providers (total),aggregate,1971,479.16,3155.07,3.16,,net disbursements,479.16,3155.07,,,
@@ -2474,4 +2477,4 @@ WXDAC,Non-DAC providers (total),aggregate,2021,18696.7,22391.08,22.39,,grant equ
 WXDAC,Non-DAC providers (total),aggregate,2022,17774.8,21089.61,21.09,,grant equivalent,17178.88,20449.02,,2022.49,9.6
 WXDAC,Non-DAC providers (total),aggregate,2023,16783.88,18098.63,18.1,,grant equivalent,16363.67,17668.39,,630.65,3.5
 WXDAC,Non-DAC providers (total),aggregate,2024,17401.13,17401.13,17.4,,grant equivalent,17099.46,17099.46,,665.37,3.8
-WXDAC,Non-DAC providers (total),aggregate,2025,13349.42,12251.95,12.25,,grant equivalent,12754.1,11686.03,,38.9,0.3
+WXDAC,Non-DAC providers (total),aggregate,2025,15992.79,14761.58,14.76,,grant equivalent,15558.04,14348.29,,159.01,1.1

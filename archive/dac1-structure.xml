@@ -2,9 +2,9 @@
 <!--NSI Web Service v10.11.8.0-->
 <message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
   <message:Header>
-    <message:ID>IDREF16055</message:ID>
+    <message:ID>IDREF22365</message:ID>
     <message:Test>false</message:Test>
-    <message:Prepared>2026-12-12T22:52:27.0122941+01:00</message:Prepared>
+    <message:Prepared>2026-12-23T02:09:23.3756142+01:00</message:Prepared>
     <message:Sender id="Unknown" />
     <message:Receiver id="Unknown" />
   </message:Header>
@@ -27384,14 +27384,14 @@ Change Parties</common:Name>
       </structure:DataStructure>
     </structure:DataStructures>
     <structure:Constraints>
-      <structure:ContentConstraint id="CR_A_DSD_DAC1@DF_DAC1" agencyID="OECD.DCD.FSD" version="1.8" validFrom="2026-10-08T12:45:24Z" isExternalReference="false" isFinal="false" type="Actual">
+      <structure:ContentConstraint id="CR_A_DSD_DAC1@DF_DAC1" agencyID="OECD.DCD.FSD" version="1.8" validFrom="2026-12-18T16:54:24Z" isExternalReference="false" isFinal="false" type="Actual">
         <common:Annotations>
           <common:Annotation>
             <common:AnnotationTitle>A</common:AnnotationTitle>
             <common:AnnotationType>ReleaseVersion</common:AnnotationType>
           </common:Annotation>
           <common:Annotation id="obs_count">
-            <common:AnnotationTitle>967656</common:AnnotationTitle>
+            <common:AnnotationTitle>1001593</common:AnnotationTitle>
             <common:AnnotationType>sdmx_metrics</common:AnnotationType>
           </common:Annotation>
         </common:Annotations>
@@ -27439,9 +27439,9 @@ Change Parties</common:Name>
             <common:Value>DNK</common:Value>
             <common:Value>SWE</common:Value>
             <common:Value>ALLM</common:Value>
-            <common:Value>MCO</common:Value>
             <common:Value>W_O</common:Value>
             <common:Value>LIE</common:Value>
+            <common:Value>MCO</common:Value>
             <common:Value>DACEU</common:Value>
             <common:Value>ISL</common:Value>
             <common:Value>FRA</common:Value>
@@ -27466,14 +27466,14 @@ Change Parties</common:Name>
             <common:Value>_Z</common:Value>
           </common:KeyValue>
           <common:KeyValue id="MEASURE">
-            <common:Value>3300</common:Value>
             <common:Value>2103</common:Value>
+            <common:Value>3300</common:Value>
             <common:Value>420</common:Value>
             <common:Value>1211</common:Value>
             <common:Value>298</common:Value>
             <common:Value>207</common:Value>
-            <common:Value>3840</common:Value>
             <common:Value>3102</common:Value>
+            <common:Value>3840</common:Value>
             <common:Value>2901</common:Value>
             <common:Value>1301</common:Value>
             <common:Value>1826</common:Value>
@@ -27503,18 +27503,18 @@ Change Parties</common:Name>
             <common:Value>415</common:Value>
             <common:Value>1210</common:Value>
             <common:Value>1904</common:Value>
-            <common:Value>1500</common:Value>
             <common:Value>1410</common:Value>
-            <common:Value>5</common:Value>
+            <common:Value>1500</common:Value>
             <common:Value>200</common:Value>
+            <common:Value>5</common:Value>
             <common:Value>1610</common:Value>
-            <common:Value>7530</common:Value>
             <common:Value>751</common:Value>
+            <common:Value>7530</common:Value>
             <common:Value>301</common:Value>
             <common:Value>1901</common:Value>
             <common:Value>1400</common:Value>
-            <common:Value>304</common:Value>
             <common:Value>1020</common:Value>
+            <common:Value>304</common:Value>
             <common:Value>1010</common:Value>
             <common:Value>2221</common:Value>
             <common:Value>1621</common:Value>
@@ -27529,12 +27529,12 @@ Change Parties</common:Name>
             <common:Value>327</common:Value>
             <common:Value>2107</common:Value>
             <common:Value>1616</common:Value>
-            <common:Value>1120</common:Value>
             <common:Value>1300</common:Value>
+            <common:Value>1120</common:Value>
             <common:Value>1999</common:Value>
             <common:Value>3403</common:Value>
-            <common:Value>11016</common:Value>
             <common:Value>11015</common:Value>
+            <common:Value>11016</common:Value>
             <common:Value>2</common:Value>
             <common:Value>2101</common:Value>
             <common:Value>345</common:Value>
@@ -27573,11 +27573,11 @@ Change Parties</common:Name>
             <common:Value>1611</common:Value>
             <common:Value>1820</common:Value>
             <common:Value>1630</common:Value>
-            <common:Value>1330</common:Value>
             <common:Value>2110</common:Value>
+            <common:Value>1330</common:Value>
+            <common:Value>2233</common:Value>
             <common:Value>2231</common:Value>
             <common:Value>295</common:Value>
-            <common:Value>2233</common:Value>
             <common:Value>3404</common:Value>
             <common:Value>11010</common:Value>
             <common:Value>4</common:Value>
@@ -27589,15 +27589,15 @@ Change Parties</common:Name>
             <common:Value>1045</common:Value>
             <common:Value>11021</common:Value>
             <common:Value>3</common:Value>
-            <common:Value>1</common:Value>
             <common:Value>3200</common:Value>
             <common:Value>7950</common:Value>
             <common:Value>3530</common:Value>
+            <common:Value>1</common:Value>
             <common:Value>300</common:Value>
             <common:Value>1903</common:Value>
             <common:Value>1624</common:Value>
-            <common:Value>1100</common:Value>
             <common:Value>1420</common:Value>
+            <common:Value>1100</common:Value>
             <common:Value>2224</common:Value>
             <common:Value>3400</common:Value>
             <common:Value>12100</common:Value>
@@ -27612,8 +27612,8 @@ Change Parties</common:Name>
             <common:Value>1310</common:Value>
             <common:Value>2104</common:Value>
             <common:Value>1620</common:Value>
-            <common:Value>307</common:Value>
             <common:Value>11024</common:Value>
+            <common:Value>307</common:Value>
             <common:Value>11020</common:Value>
             <common:Value>12000</common:Value>
             <common:Value>11026</common:Value>
